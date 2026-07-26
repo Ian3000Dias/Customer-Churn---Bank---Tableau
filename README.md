@@ -201,7 +201,7 @@ Master's in Data Analytics
 **Skills:** Tableau • SQL • Python • Power BI • Data Analysis • Business Intelligence
 
 - LinkedIn: [*Add your LinkedIn profile*](https://www.linkedin.com/in/iandias20/)
-- GitHub: *Add your GitHub profile*
+- GitHub: [*Add your GitHub profile*](https://github.com/Ian3000Dias)
 
 ---
 
