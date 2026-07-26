@@ -1,0 +1,41 @@
+Customer Churn Analysis
+
+What is Customer Churn?
+> Churn -> Customers deciding to stop buying from a business
+	-> Customer loss over time
+
+> Questions for Customer Churn Analysis
+ 1) Who is leaving? -> Identify customers most likely to leave
+ 2) When are they leaving? -> Moments when drop-off occurs
+ 3) Why are they leaving? -> uncover underlying causes
+
+Why Churn matters to a business?
+> Acquisition Costs Are High -> expensive to win new customer than retaining old ones
+> Revenue Lost - Now and Later -> Lost customer = lost sales today and future
+> Warning Signal -> high churn = something is wrong
+
+Real-World Use cases:
+> Subscription Streaming
+> Mobile & Internet Providers
+> E-commerce
+> Fitness
+> Banking
+
+#> Data -> Pattern -> Decision -> Fewer customers leaving
+
+Finding Patterns in Churn Data
+> Demographic Pattern -> Age groups, locations or customer segments
+> Behavioural Signals -> Multiple complaints, refund requests, support tickets
+> Usage Patterns -> rare engagement = more churn?
+
+Data Points Used in Churn Analysis
+> Customer Details
+> Purchase and Usage History
+> Interaction History
+> Plan and Product Details
+
+Key Takeaways
+> Define Churn Clearly -> what churn means for ur specific business
+> Calculate Churn Rate -> customer lost + customer at start of period
+> Hunt for patterns -> Segment by demographics, behaviour and usage
+> Translate Insights into actions -> Every pattern should lead to a recommendation
