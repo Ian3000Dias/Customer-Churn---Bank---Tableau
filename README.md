@@ -97,19 +97,19 @@ The dashboard supports dynamic filtering using:
 
 > 
 
-```
+
 <img width="1656" height="861" alt="Screenshot 2026-07-26 195719" src="https://github.com/user-attachments/assets/74a84626-473e-4573-a5e6-7f0d301cb413" />
 
-```
+
 
 ### Detailed Customer View
 
 > 
 
-```
+
 <img width="1655" height="833" alt="Screenshot 2026-07-26 195939" src="https://github.com/user-attachments/assets/93ee827c-0c66-4e0a-a451-12085e3addad" />
 
-```
+
 
 ---
 
