@@ -1,5 +1,10 @@
 # 📊 Customer Churn Dashboard | Tableau
 
+![Tableau](https://img.shields.io/badge/Tableau-Data%20Visualization-E97627?logo=tableau)
+![SQL](https://img.shields.io/badge/SQL-Analysis-blue)
+![Status](https://img.shields.io/badge/Project-Completed-brightgreen)
+![License](https://img.shields.io/badge/License-MIT-green)
+
 An interactive Tableau dashboard designed to analyse customer churn patterns across demographic and behavioural factors. The dashboard enables users to explore churn trends through interactive filters and visualisations, helping identify customer segments with a higher likelihood of leaving.
 
 ---
